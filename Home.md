@@ -43,9 +43,9 @@ This report consists of our targets which we wanted to achieve in our first week
 •	Helped Shimony in deciding user Interface.
 
 ## Next week’s tasks:
-•	Working on weekly reports. (Shafaq Bilal)
-•	Team presentation creation and presenting. (Shafaq and Umair)
-•	Team meeting (in-person) scheduled twice to go through what has 
+	Working on weekly reports. (Shafaq Bilal)
+	Team presentation creation and presenting. (Shafaq and Umair)
+	Team meeting (in-person) scheduled twice to go through what has 
         been done. (Umair)
 •	Active 50% goal of basic prototype. (Shimony Mittal)
 •	Work intensively on requirement analysis. (All members)
